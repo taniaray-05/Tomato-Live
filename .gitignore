@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/
+actors.json
+*.log
+*.pem
+*.key
+reference_backup/
+payment_test.py
